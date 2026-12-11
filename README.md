@@ -17,6 +17,13 @@ A conversational skill for brand discovery, art-directed visual exploration, vis
 5. Reconstruct approved logo/type assets as editable vectors.
 6. Build identity applications, validate rights and production conditions, and package deliverables.
 
+## Lightweight quality improvement (Phase 1)
+- A compact eight-case Golden Set for maintainers, not end users.
+- An optional project profile to remember confirmed decisions and avoid repeating discovery questions.
+- A quick internal smoke check for normal work; full regression only for shared workflow/rubric/tool changes or releases.
+- Case-study and lesson-learned templates to promote validated cross-project knowledge without hard-coding one brand's preferences globally.
+- No mandatory benchmark forms, long-running image generation, or heavy CI for ordinary projects.
+
 ## Repository map
 - `SKILL.md`: primary agent instructions.
 - `workflows/`: creative direction, exploration, review and finalization.
@@ -24,7 +31,7 @@ A conversational skill for brand discovery, art-directed visual exploration, vis
 - `quality-assurance/`: visual, logo, cross-platform and print checks.
 - `references/`: interview, rights, color, Chinese wordmark, vector workflow and delivery guidance.
 - `templates/`: brand brief, registers, visual design brief and review records.
-- `scripts/`: basic structural, SVG and hash utilities.
+- `scripts/`: basic structural, SVG and hash utilities.\n- `evaluation/`: compact Golden Set and lightweight regression procedure.\n- `CHANGELOG.md`: tracked design-system improvements.
 
 ## Install
 Copy `SKILL.md`, `workflows/`, `visual-design-engine/`, `quality-assurance/`, `references/`, `templates/`, and `scripts/` into the skill directory used by your agent. Keep the directory name `brand-vi-studio`. Host-specific installation paths vary.
