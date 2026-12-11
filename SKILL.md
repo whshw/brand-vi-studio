@@ -123,5 +123,28 @@ Deliver:
 
 Use COMPLETE, PROVISIONAL, BLOCKED and NOT APPLICABLE. Call a package COMPLETE only when mandatory items have evidence.
 
+## Lightweight evaluation and persistent project memory
+
+Read `evaluation/README.md` when maintaining the Skill. Use the evaluation system in two modes:
+
+### Default project mode (protect user time)
+- Do not ask an ordinary user to complete Golden Set cases, evaluation forms or benchmark questionnaires.
+- Reuse confirmed context from the current conversation and the project's optional `project-profile.json`.
+- If a profile exists, read it first and ask only about materially missing or changed information.
+- Save only useful confirmed decisions; do not require every profile field to be filled.
+- For normal design work, run the quick internal smoke check in `evaluation/regression.md`; do not run all benchmark cases or lengthy image-generation tests.
+- Ask at most 1–3 high-value questions when possible. If the user wants speed, state reasonable assumptions and continue with a clearly provisional result.
+- Do not expose internal scores unless they help explain a real design trade-off or the user asks.
+
+### Maintainer mode (shared Skill changes only)
+- Run the eight-case Golden Set in `evaluation/golden-set-v1.md` when changing shared workflows, evaluation rubric, prompts, tool behavior or preparing a release.
+- Follow `evaluation/regression.md`; inspect each failure, not only the aggregate score.
+- Use deterministic checks for objective requirements and human review for subjective visual quality.
+- Never treat model-judge scores as ground truth without human calibration.
+- Record meaningful lessons using `templates/lesson-learned.md`; promote them into shared rules only after evidence shows they generalize beyond one brand.
+- Keep brand-specific preferences in that project's profile, not in global instructions.
+
+The Golden Set is a small regression guardrail, not a comprehensive measure of design excellence. It must not slow down or burden normal users.
+
 ## Conversation
 Use the user's language. Keep turns concise and substantive. Explain trade-offs. If the user delegates, proceed with documented recommendations; flag only consequential decisions for approval.
