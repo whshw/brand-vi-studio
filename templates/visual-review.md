@@ -1,0 +1,16 @@
+# Visual review record
+- Asset/version:
+- Brief reference:
+- Reviewer/date:
+- Hard gates: PASS / FAIL (evidence):
+- Brand fit (0–5):
+- Distinctiveness (0–5):
+- Composition (0–5):
+- Craft (0–5):
+- Application fitness (0–5):
+- Image integrity (0–5):
+- Weighted score:
+- Top three defects:
+- Corrective actions:
+- Decision: ITERATE / APPROVE / REJECT
+- User approval/delegation:
