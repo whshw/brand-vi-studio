@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Brand VI project profile",
+  "description": "Optional lightweight memory for one brand project. Unknown values may be omitted.",
+  "type": "object",
+  "properties": {
+    "brand_name": {"type": "string"},
+    "language_and_script": {"type": "string"},
+    "industry_and_offering": {"type": "string"},
+    "audience": {"type": "string"},
+    "positioning": {"type": "string"},
+    "brand_personality": {"type": "array", "items": {"type": "string"}},
+    "visual_preferences": {"type": "array", "items": {"type": "string"}},
+    "avoid": {"type": "array", "items": {"type": "string"}},
+    "approved_direction": {"type": "string"},
+    "logo_decisions": {"type": "array", "items": {"type": "string"}},
+    "palette_status": {"type": "string", "enum": ["unknown", "provisional", "approved"]},
+    "typography_and_licenses": {"type": "array", "items": {"type": "string"}},
+    "primary_applications": {"type": "array", "items": {"type": "string"}},
+    "production_constraints": {"type": "array", "items": {"type": "string"}},
+    "confirmed_decisions": {"type": "array", "items": {"type": "string"}},
+    "open_questions": {"type": "array", "items": {"type": "string"}},
+    "last_updated": {"type": "string"}
+  },
+  "additionalProperties": false
+}
