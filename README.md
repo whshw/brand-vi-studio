@@ -22,7 +22,7 @@ A conversational skill for brand discovery, art-directed visual exploration, vis
 - `workflows/`: creative direction, exploration, review and finalization.
 - `visual-design-engine/`: generation, prompt, moodboard, Chinese typography, composition and rubric.
 - `quality-assurance/`: visual, logo, cross-platform and print checks.
-- `references/`: interview, rights, color, Chinese wordmark and delivery guidance.
+- `references/`: interview, rights, color, Chinese wordmark, vector workflow and delivery guidance.
 - `templates/`: brand brief, registers, visual design brief and review records.
 - `scripts/`: basic structural, SVG and hash utilities.
 
@@ -33,6 +33,6 @@ Copy `SKILL.md`, `workflows/`, `visual-design-engine/`, `quality-assurance/`, `r
 Invoke `brand-vi-studio`: "Help me build a complete visual identity system for [brand]. Start with a short discovery conversation."
 
 ## Quality and limitations
-The rubric structures critique; it does not make aesthetics objective. Human review and user approval remain essential. Image generation is suitable for exploration and imagery, not a substitute for accurate Chinese typography, editable vectors or print production files.
+The rubric structures critique; it does not make aesthetics objective. Human review and user approval remain essential. Image generation is suitable for exploration and imagery, not a substitute for accurate Chinese typography, editable vectors or print production files. SVG is the default vector master; retain the native source format of the chosen design application. Adobe Illustrator and `.ai` are optional, not required.
 
 No workflow can guarantee zero infringement, copyright protection or trademark registration. Commercial-use permission is distinct from copyright eligibility and trademark clearance. Native AI files, Pantone references and print-ready CMYK PDFs require appropriate software, verified references, printer specifications and validation.
