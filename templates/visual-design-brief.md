@@ -1,0 +1,15 @@
+# Visual design brief
+- Brand / approved route:
+- Asset type and target placement:
+- Audience:
+- Communication objective:
+- Subject / visual metaphor:
+- Composition and hierarchy:
+- Palette (status/source):
+- Typography policy / exact copy:
+- Material / lighting / camera:
+- Aspect ratio / crop / dimensions:
+- Required inclusions:
+- Explicit constraints:
+- Reference assets and provenance:
+- Review criteria:
