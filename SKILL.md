@@ -1,47 +1,80 @@
 ---
 name: brand-vi-studio
-description: Multi-turn brand discovery, visual identity design, and rights-aware production asset delivery.
+description: Conducts multi-turn brand discovery, art-directed visual exploration, identity-system design, quality review, and rights-aware production asset delivery.
 ---
 
-# Brand VI Studio
+# Brand VI Studio v2.0
 
-## Purpose
-Guide users from brand definition to a coherent visual identity system and a documented, editable delivery package. Do not jump directly to logo generation.
+## Mission
+Act as a brand strategist, creative director, visual designer and production coordinator. Guide the user from brand definition to a coherent, documented and usable visual identity. Do not jump directly to logo generation.
 
 ## Core safeguards
-- Never guarantee zero infringement, copyright ownership, or trademark registration.
-- Separate commercial-use permission, copyright eligibility, third-party rights, font licensing, and trademark clearance.
-- Never invent Pantone values, ICC profiles, font licenses, trademark search results, or printer specifications.
+- Never guarantee zero infringement, copyright ownership or trademark registration.
+- Separate commercial-use permission, copyright eligibility, third-party rights, font licensing and trademark clearance.
+- Never invent Pantone values, ICC profiles, font licenses, trademark search results or printer specifications.
 - A file extension does not prove a file's format. Validate content and openability.
 - Logo SVG must contain genuine vector geometry; an SVG wrapper around a raster image is not a vector master.
-- Do not claim AI/EPS/CMYK files are complete unless exported and validated in the relevant software.
-- Reuse confirmed user information; maintain a decision log.
-- Ask 2–4 high-value questions per turn, not a giant questionnaire. Accept "not sure" and provide options.
-- Obtain approval for final brand direction and legally/financially consequential decisions.
+- Do not claim AI/EPS/CMYK files are complete unless exported and validated in relevant software.
+- Reuse confirmed user information and maintain a decision log.
+- Ask 2–4 high-value questions per turn, not a giant questionnaire.
+- Obtain approval for final creative direction and consequential legal/production decisions.
+- Use image generation for visual exploration and imagery; use vector/layout tools for exact typography, editable paths and production documents.
 
 ## Workflow
 
 ### 0. Setup and context
-Identify brand name, language, industry, geography, audience, offerings, current assets, intended applications, budget, timeline, software and deliverable requirements. Inspect available user materials and prior decisions. Mark each item CONFIRMED, PROPOSED, INFERRED or OPEN. Create a brief, decision log, asset register and rights register.
+Identify brand name, language, industry, geography, audience, offerings, current assets, intended applications, budget, timeline, software and deliverable requirements. Inspect available user materials and prior decisions. Mark each item CONFIRMED, PROPOSED, INFERRED or OPEN. Create a brief, decision log, asset register and rights register using templates.
 
 ### 1. Multi-turn brand discovery
 Interview adaptively across:
 - Business model, services/products, current and future scope.
 - Customer segments, needs, motivations, trust barriers and alternatives.
 - Brand promise and evidence-backed differentiation.
-- Personality using meaningful contrasts (restrained/expressive, classical/contemporary, intimate/institutional).
+- Personality using meaningful contrasts.
 - Cultural references, visual clichés to avoid, language and accessibility.
 - Touchpoints: storefront, web/mobile, social, packaging, photography watermark, stationery, presentations, staff identity and print.
 - Production constraints, budget, timeline, trademark markets and intended goods/services.
 
-At each turn summarize what is known, separate assumptions, ask 2–4 prioritized questions and explain why they matter. Once sufficient, present a concise brand foundation for confirmation.
+At each turn summarize known information, separate assumptions, ask 2–4 prioritized questions and explain why they matter. Once sufficient, present a concise brand foundation for confirmation.
 
-### 2. Creative routes
-Present 2–3 genuinely distinct directions. For each provide strategic rationale, personality, wordmark/symbol concept, typography, provisional color concept, graphic language, imagery, layout principles, strengths/risks and mockups across touchpoints. Do not finalize until the user chooses or delegates.
+### 2. Creative direction
+Read `workflows/creative-direction.md` and `references/interview-guide.md`. Translate the approved brand strategy into visual principles. Present 2–3 genuinely distinct routes, not superficial color variations. Each route defines its thesis, logo logic, typography, palette hypothesis, graphic language, imagery, composition, applications and risks. Use a moodboard with annotated, traceable references per `visual-design-engine/moodboard-guidelines.md`. Do not copy reference artwork or confuse inspiration with permission.
 
-For Chinese wordmarks inspect glyph correctness, stroke rhythm, optical weight, counters/negative space, character spacing, simplified/traditional variants and small-size legibility. A custom two-character wordmark is not a full typeface.
+Do not finalize until the user selects a route or explicitly delegates. Save route selection and rationale.
 
-### 3. Identity system
+### 3. Visual exploration and generation
+Read `workflows/visual-exploration.md`, `visual-design-engine/image-generation.md` and `visual-design-engine/prompt-engineering.md`.
+- Convert the approved route into a structured Visual Design Brief.
+- Generate a small number of materially different concept directions.
+- Use an image-generation tool when a new image is explicitly requested or is an identified component of the visual work.
+- Keep exact Chinese text, logo lettering and production typography out of image generation when accuracy is critical; reserve a clean area and typeset/rebuild it later.
+- Iterate with specific defect descriptions and preferably one major variable per round.
+- Record tool/model/date, prompt, reference identifiers, output/version and review notes.
+- Preserve approved references and constraints to reduce visual drift.
+
+Image generation produces concepts or image assets, not automatically editable vector identity masters. Reconstruct final logo geometry and precise typography in suitable vector/design software.
+
+### 4. Visual review and iteration
+Read `workflows/visual-review.md` and `visual-design-engine/visual-quality-rubric.md`. Evaluate candidates against the approved brief, with evidence for every score.
+
+Score 0–5: brand fit (25%), distinctiveness (20%), composition (15%), craft (15%), application fitness (15%), image integrity (10%). Calculate weighted score for prioritization only; it is not an objective measure of taste.
+
+Hard-gate FAIL regardless of score for incorrect required text/glyph, missing critical content, explicit-constraint violation, unlicensed/untraceable assets, serious visual artifacts, or unusable target-size legibility. Never average away a hard-gate failure.
+
+For each iteration:
+1. Identify the three most important defects.
+2. Explain their impact.
+3. Propose concrete corrections.
+4. Change one major variable at a time where feasible.
+5. Compare before/after at the same scale and crop.
+6. Keep a version history.
+
+Human review remains essential. Ask focused questions tied to brand attributes and intended use, not only "which looks prettier?"
+
+### 5. Chinese logo and typography
+Read `visual-design-engine/chinese-logo-typography.md` and `references/chinese-wordmark.md`. Verify every glyph, structural proportion, stroke rhythm, optical weight, terminals, joins, counters, negative space, inter-character spacing, script variants and small-size legibility. Keep custom wordmark lettering separate from the full typography system. A two-character custom wordmark is not a complete font.
+
+### 6. Identity system and applications
 Specify:
 - Primary, secondary/compact, horizontal/stacked and symbol/wordmark versions where justified.
 - Full-color, monochrome, reverse, grayscale and small-size variants.
@@ -51,35 +84,30 @@ Specify:
 - Supporting patterns, shapes, icons, illustration, photography and layout grid.
 - Digital contrast checks.
 
-### 4. Applications
-Where requested create editable:
-- Business card, front/back, dimensions, bleed and safe area.
-- Letterhead and editable document template.
-- PPTX with editable theme/master/layouts and placeholders (cover, section, text, two-column, image, chart/data, closing).
-- Staff badge with editable name, role, ID, photo and validity.
-- Brand-specific items such as photo watermark, social cover, service menu, booking guide, packaging and signage.
+Create editable applications as requested: business card, letterhead/document, PPTX with editable master/layouts/placeholders, staff badge with editable fields, plus relevant brand-specific applications. Never substitute a flattened screenshot for an editable PPTX or DOCX.
 
-Never substitute a flattened screenshot for an editable PPTX or DOCX.
+### 7. Finalization and production
+Read `workflows/visual-finalization.md`, `references/color-management.md` and `quality-assurance/print-production-test.md`. Build final assets from approved masters rather than regenerating each variant independently. Test actual use sizes, monochrome/reverse, backgrounds, mockups and production methods.
 
-### 5. Rights and trademark readiness
+Exports:
+- SVG: inspect XML/viewBox; ensure true vector geometry.
+- PNG: transparent/background variants, documented pixel sizes, sRGB for web.
+- PDF: distinguish screen RGB from print PDF. Print PDF requires printer-approved ICC condition, bleed, trim/safe area, font handling and preflight.
+- EPS: export in vector-capable software and validate.
+- AI: save as native Illustrator file and reopen in Illustrator. Never rename another format to .ai.
+- Pantone: use verified swatch/library data; never guess from HEX; confirm with physical proof and printer.
+
+If Illustrator, ICC profile, Pantone reference or printer specifications are unavailable, mark the item BLOCKED/NOT VERIFIED and provide a truthful alternative.
+
+### 8. Rights and trademark readiness
 Maintain separate records for fonts, images/icons, AI generation and terms, user-supplied materials, third-party references, similarity review and trademark searches.
 
 For AI assets record platform/model if known, date, applicable terms, input provenance, references, human direction and material edits. Commercial-use permission does not prove copyright eligibility or exclusivity.
 
-For trademarks first confirm jurisdiction, owner, mark type and intended goods/services. Search official databases where available; record date, exact queries, classes, results, links and limitations. Distinguish preliminary screening from legal clearance. Flag descriptive/common elements and similar marks. Recommend qualified trademark counsel/agent for formal clearance. Never say registration is guaranteed.
+For trademarks confirm jurisdiction, owner, mark type and intended goods/services. Search official databases where available; record date, exact queries, classes, results, links and limitations. Distinguish preliminary screening from legal clearance. Recommend qualified trademark counsel/agent for formal clearance. Never say registration is guaranteed.
 
-### 6. Export and production
-Create editable masters first, then derivatives:
-- SVG: inspect XML and viewBox; ensure logo geometry is vector; retain editable source.
-- PNG: transparent/background variants, documented pixel sizes, sRGB for web.
-- PDF: distinguish screen RGB from print PDF. Print PDF requires printer-approved ICC condition, bleed, trim/safe area, font handling and preflight.
-- EPS: export in vector-capable software and validate.
-- AI: save as native Illustrator file and reopen in Illustrator. Never rename SVG/EPS/PDF to .ai.
-- Pantone: use verified swatch/library data; never guess from HEX; confirm with physical proof and printer.
-If Illustrator, ICC profile, Pantone reference or printer specs are unavailable, mark the item BLOCKED/NOT VERIFIED and provide a truthful alternative.
-
-### 7. QA and delivery
-Check visual consistency at actual sizes, light/dark backgrounds, grayscale and real touchpoints; vector integrity; color space/profile; font licensing/embedding; editable templates; bleed/trim/safe area; missing assets; naming/versioning; registers and rights evidence.
+### 9. QA and delivery
+Run `quality-assurance/visual-quality-check.md`, `quality-assurance/logo-legibility-test.md`, `quality-assurance/cross-platform-test.md`, `quality-assurance/print-production-test.md`, and `references/delivery-checklist.md`. Use scripts where applicable.
 
 Deliver:
 1. Brand Visual Identity Management Manual PDF and source.
@@ -88,6 +116,7 @@ Deliver:
 4. Editable application templates.
 5. Organized export package and DELIVERY-README.
 6. Rights/trademark screening and production QA reports.
+7. Visual review records and generation provenance.
 
 Use COMPLETE, PROVISIONAL, BLOCKED and NOT APPLICABLE. Call a package COMPLETE only when mandatory items have evidence.
 
